@@ -6,6 +6,8 @@ So far that has meant interning on data engineering at a fintech (PaySwitch), fa
 
 I study Computer Science with Statistics at the University of Ghana. Based in Accra, open to relocate.
 
+**[Resume (1 page, PDF)](resume/Ryan_Brown_CV.pdf)** · last updated 16 December 2026
+
 ## Projects
 
 - **[opportunity-hunter-bot](https://github.com/blip-cmd/opportunity-hunter-bot):** scheduled pipeline that collects job and scholarship postings, filters them with fixed rules, then has an LLM review the shortlist. Claims about who may apply must quote the real posting page. Python, GitHub Actions.
